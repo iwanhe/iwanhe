@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Iwan Herdian 👋</h1>
 
 <p align="center">
-  <b>Development Manager @ KCSI · Nojorono Group</b><br/>
+  <b>Development Manager @ KCSI (Karya Cipta Solusi Internasional)</b><br/>
   Oracle ACE Associate · Oracle APEX · Oracle EBS R12.2 · Kudus, Indonesia 🇮🇩
 </p>
 
@@ -15,7 +15,7 @@
 
 ### 🧭 About me
 
-- 👥 Leading **Tim PANDAWA**, a 10-person IT Upstream Development team building Oracle APEX applications and Oracle EBS customizations across Nojorono Group subsidiaries
+- 👥 Leading **Tim PANDAWA**, a 10-person IT Upstream Development team building Oracle APEX applications and Oracle EBS customizations for the business entities KCSI serves
 - 🏅 **Oracle ACE Associate** (APEX focus), 2026–2027
 - 🗂️ **18+ years** in Oracle ERP, from EBS functional consulting to leading development
 - ✍️ Writing hands-on **Oracle APEX & EBS articles in Bahasa Indonesia** on Medium, to grow the local Oracle community
