@@ -25,7 +25,7 @@
 
 I lead through clear ownership, evidence-based decisions, and adaptable coaching and delegation. I value **proven outcomes, engineering standards, security, knowledge sharing, and honest communication**. My goal is to build a team that delivers reliably without depending on a single person.
 
-➡️ Read [How I Work](WORKING-WITH-ME.md) for my leadership principles, collaboration preferences, and decision-making approach.
+➡️ Read the guides: [How I Work (English)](WORKING-WITH-ME.md) · [Cara Saya Bekerja (Bahasa Indonesia)](CARA-SAYA-BEKERJA.md) for my leadership principles, collaboration preferences, and decision-making approach.
 
 ### 🔭 Current focus
 
