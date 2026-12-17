@@ -21,6 +21,12 @@
 - ✍️ Writing hands-on **Oracle APEX & EBS articles in Bahasa Indonesia** on Medium, to grow the local Oracle community
 - 🤖 Exploring **AI-assisted Oracle development**: building Claude skills for APEX, ORDS, PL/SQL, and deployment standards
 
+### 🤝 How I work
+
+I lead through clear ownership, evidence-based decisions, and adaptable coaching and delegation. I value **proven outcomes, engineering standards, security, knowledge sharing, and honest communication**. My goal is to build a team that delivers reliably without depending on a single person.
+
+➡️ Read the guides: [How I Work (English)](WORKING-WITH-ME.md) · [Cara Saya Bekerja (Bahasa Indonesia)](CARA-SAYA-BEKERJA.md) for my leadership principles, collaboration preferences, and decision-making approach.
+
 ### 🔭 Current focus
 
 - Development standards and **ADT-based CI/CD** for Oracle APEX + EBS (Dev → UAT → Prod)
